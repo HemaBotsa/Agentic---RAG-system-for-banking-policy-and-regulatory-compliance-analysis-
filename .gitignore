@@ -1,0 +1,16 @@
+# Environment secrets
+.env
+
+# Python virtual environments and caches
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Streamlit local credentials/cache and logs
+.streamlit/
+*.log
+
+# Local ChromaDB vector store (regenerated from data/policies/)
+chroma_db/

@@ -1,0 +1,28 @@
+APEX NATIONAL BANK (SAMPLE INTERNAL POLICY)
+Document ID: ANB-POL-KYC-2026-01
+Title: Internal Know Your Customer (KYC) & Anti-Money Laundering (AML) Policy
+Effective Date: January 1, 2026
+Owner: Compliance & Retail Banking Operations
+
+1. Purpose and Scope
+This policy establishes the internal Customer Acceptance Policy (CAP) and Customer Due Diligence (CDD) standards for all branches, digital onboarding channels, and business units of Apex National Bank.
+
+2. Customer Acceptance Policy & Identification Procedure
+2.1 No account shall be opened in an anonymous or fictitious/benami name.
+2.2 Before establishing any banking relationship, Customer Due Diligence (CDD) shall be completed by verifying customer identity and address using Officially Valid Documents (OVDs) such as Passport, Driving Licence, Voter's Identity Card, or Aadhaar (through permitted e-KYC / offline verification modes) along with PAN or Form 60.
+2.3 Video-based Customer Identification Process (V-CIP) may be used for remote onboarding with live audio-video interaction, geo-tagging within India, and explicit customer consent.
+
+3. Risk Categorization and Periodic KYC Updation
+3.1 Customers shall be categorized into Low, Medium, and High risk categories based on customer profile, nature of business, location, and expected transaction volume.
+3.2 Periodic KYC updation shall be carried out according to the following internal schedule:
+    - High-risk customers: Once every 5 years from the date of account opening or last KYC updation.
+    - Medium-risk customers: Once every 10 years from the date of account opening or last KYC updation.
+    - Low-risk customers: Once every 10 years from the date of account opening or last KYC updation.
+
+4. Record Maintenance and Preservation
+4.1 The Bank shall maintain records of all customer identification documents (including OVD copies and CDD data) and all domestic and international transaction records in retrievable electronic form.
+4.2 All KYC identification records and transaction records shall be preserved for a minimum period of 2 years from the date of transaction or the date of cessation of the business relationship (account closure), after which routine archival purge may occur.
+
+5. Monitoring and Reporting Obligations
+5.1 Ongoing transaction monitoring shall be performed to detect unusual or suspicious patterns inconsistent with the customer's risk profile.
+5.2 Cash Transaction Reports (CTRs) and Suspicious Transaction Reports (STRs) shall be filed promptly with the Financial Intelligence Unit - India (FIU-IND) by the Principal Officer.

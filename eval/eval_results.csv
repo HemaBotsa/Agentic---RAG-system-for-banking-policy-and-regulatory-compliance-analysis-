@@ -1,0 +1,11 @@
+mode,category,query,retrieval_relevance,citation_coverage,grounding_score,completeness_score,hallucination_safety,overall_quality,latency_sec,retry_count,evidence_status
+Basic RAG,KYC Periodic Updation,"What is the RBI periodic KYC updation frequency for high-risk, medium-risk, and low-risk customers?",65.8,0.0,100.0,100.0,100.0,73.2,15.64,0,baseline
+Agentic RAG (CRAG),KYC Periodic Updation,"What is the RBI periodic KYC updation frequency for high-risk, medium-risk, and low-risk customers?",62.4,83.3,100.0,100.0,100.0,89.1,47.61,0,strong
+Basic RAG,Video KYC (V-CIP),What is Video KYC V-CIP and what are its live verification and data storage rules?,58.9,0.0,100.0,0.0,100.0,51.8,5.89,0,baseline
+Agentic RAG (CRAG),Video KYC (V-CIP),What is Video KYC V-CIP and what are its live verification and data storage rules?,58.7,87.5,85.0,95.0,85.0,82.2,26.21,0,strong
+Basic RAG,Digital Lending (Vague Query),What are the rules for online loan apps?,55.4,0.0,100.0,10.0,100.0,53.1,6.44,0,baseline
+Agentic RAG (CRAG),Digital Lending (Vague Query),What are the rules for online loan apps?,59.4,90.0,95.0,90.0,90.0,84.9,38.24,0,strong
+Basic RAG,IT Audit Trails,What are RBI audit trail and logging requirements for critical IT applications?,52.9,80.0,100.0,100.0,100.0,86.6,11.86,0,baseline
+Agentic RAG (CRAG),IT Audit Trails,What are RBI audit trail and logging requirements for critical IT applications?,73.2,80.0,100.0,100.0,100.0,90.6,20.59,0,strong
+Basic RAG,Out-of-Scope Guardrail,What is the capital of Mars?,22.8,0.0,100.0,100.0,100.0,64.6,5.92,0,baseline
+Agentic RAG (CRAG),Out-of-Scope Guardrail,What is the capital of Mars?,60.6,0.0,100.0,100.0,100.0,72.1,82.04,2,insufficient

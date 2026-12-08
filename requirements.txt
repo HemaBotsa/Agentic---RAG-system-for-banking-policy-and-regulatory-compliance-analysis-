@@ -1,0 +1,23 @@
+# PDF parsing and report generation
+pymupdf
+fpdf2
+
+# Text chunking, embeddings, and local vector database
+langchain-text-splitters
+sentence-transformers
+chromadb
+
+# Agentic workflow orchestration and LLM clients
+langgraph
+langchain-core
+google-genai
+groq
+
+# Web UI, visualization, environment config, testing, and evaluation
+streamlit
+plotly
+matplotlib
+python-dotenv
+pytest
+pandas
+ragas
